@@ -1,0 +1,5 @@
+{
+  "name": "Account Checker UI",
+  "description": "A user interface replica for a tool that checks account details, tokens, and cookies, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
